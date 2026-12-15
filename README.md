@@ -17,6 +17,8 @@
 [![License](https://img.shields.io/badge/license-MIT-blue?style=for-the-badge)](https://github.com/RoxyAPI/ai-spiritual-companion/blob/main/LICENSE)
 [![Deploy with Vercel](https://img.shields.io/badge/Deploy-Vercel-000000?style=for-the-badge&logo=vercel)](https://vercel.com/new/clone?repository-url=https://github.com/RoxyAPI/ai-spiritual-companion&env=ROXY_API_KEY,NEXT_PUBLIC_SUPABASE_URL,NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY,GOOGLE_GENERATIVE_AI_API_KEY&envDescription=One%20key%20for%20the%20calculations%2C%20your%20Supabase%20project%2C%20and%20one%20model%20key&envLink=https://roxyapi.com/pricing)
 
+MIT licensed. Runs on a RoxyAPI key: a free 14-day trial key on request at [roxyapi.com/contact](https://roxyapi.com/contact?subject=trial), or any plan from $39 a month for every domain.
+
 ## Features
 
 Everything in this list is in the repository and runs locally on your machine.
@@ -196,7 +198,7 @@ One chart calculation for the lifetime of the account, plus whatever the convers
 
 The natal chart is the expensive immutable thing, and it is computed once and cached. After that, a turn costs a calculation only when the question needs one: asking how somebody is feeling calls nothing, and asking for today transits calls one tool. The model decides, and the tools it may reach are a curated set rather than everything available.
 
-RoxyAPI plans are request based and start free. Details at https://roxyapi.com/pricing
+RoxyAPI plans are request based, from $39 a month for every domain. Details at https://roxyapi.com/pricing
 
 ## Can I add paid plans to this
 
@@ -309,7 +311,7 @@ The build itself needs no keys at all, and continuous integration proves that on
 
 ## Built with RoxyAPI
 
-Every calculation here comes from [RoxyAPI](https://roxyapi.com), the insight API covering Western astrology, Vedic astrology, forecasting, human design, Chinese astrology, feng shui, Mesoamerican astrology, Vastu, numerology, Kabbalah, tarot, biorhythm, Ayurveda, I Ching, crystals, dreams, and angel numbers. One key, 18+ domains, typed SDKs in 5+ languages, Remote MCP for agents, and drop in UI components.
+Every calculation here comes from [RoxyAPI](https://roxyapi.com), the insight API covering Western astrology, Vedic astrology, forecasting, human design, Chinese astrology, feng shui, Mesoamerican astrology, Vastu, numerology, Kabbalah, tarot, biorhythm, Ayurveda, I Ching, crystals, dreams, and angel numbers. One key, 18+ domains, typed SDKs in seven languages, Remote MCP for agents, and drop in UI components.
 
 - [Pricing and keys](https://roxyapi.com/pricing)
 - [Documentation](https://roxyapi.com/docs)
